@@ -1,1 +1,1 @@
-export const pruebaErrorTipos: number = 'esto-debe-fallar-en-typecheck';
+export const pruebaErrorTipos: number = "esto-debe-fallar-en-typecheck";
