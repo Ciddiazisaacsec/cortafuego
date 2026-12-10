@@ -1,0 +1,5 @@
+# Política de cadena de suministro (pnpm v12)
+# Exige al menos 7 días (10080 minutos) desde la publicación de cualquier versión
+# antes de permitir su resolución/instalación.
+minimumReleaseAge: 10080
+minimumReleaseAgeStrict: true
